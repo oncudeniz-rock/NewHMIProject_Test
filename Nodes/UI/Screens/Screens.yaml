@@ -1,2 +1,7 @@
 Name: Screens
 Type: ScreensCategoryFolder
+Children:
+- Name: Screen1
+  Id: g=fd3772b682441e288fe77be49bfac9af
+  Supertype: Screen
+  ReferenceType: HasComponent
